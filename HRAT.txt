@@ -1,0 +1,98 @@
+BABUSHKA SIM    /    BETA 0.3
+Windows x64     /    1 hráč     /    rozhraní v angličtině
+
+JAK ZAČÍT
+
+Rozbal celý archiv a spusť BabushkaSIM.exe. Soubor ponech vedle složek
+BabushkaSIM_Data a MonoBleedingEdge. Unity ani připojení k internetu
+pro spuštění hotové hry nepotřebuješ.
+
+1. Klikni na PLAY. Přes SAVES si můžeš založit další čtyři profily.
+2. V bytě klikni na dveře MARKET nebo stiskni Enter. Vyber vybavení
+   a potvrď ENTER MARKET. Zpočátku bojuješ rukama.
+3. Vedle tebe leží první zbraň. Stiskni E a pak Q.
+4. U regálů a pokladen použij E. Dřevěné krabice rozbij úderem.
+5. U objektu SAFE stiskni E. Obsah batohu je teď v bezpečí.
+   Pokud chceš uložit i zbraň, vyber v batohu USE FISTS a až pak použij SAFE.
+6. Vyber průchod podle barvy a nápisu. Projdi chodbou pomocí WASD.
+   Podržením M zobrazíš mapu. Pro návrat domů najdi zelený EXIT, stiskni E
+   a potvrď CHECK OUT. EXIT se objevuje od druhé místnosti.
+7. V bytě najdeš nové zbraně ve WARDROBE. Nalezené suvenýry si prohlédneš
+   v PANTRY. V JOBS si vyzvedni odměny za splněné úkoly.
+
+KUDY DÁL
+
+Každá výprava má novou mapu bez stanoveného konce. V místnosti si
+vybereš ze dvou až tří cest. Směr se mění podle toho, odkud přijdeš.
+Chodbou můžeš běžet, zastavit se, vrátit se nebo použít úskok. Nepřátelé tě
+mohou dostihnout u dveří. Jakmile celou chodbu přejdeš, vstup se za tebou
+uzavře a ukáže se nápis SEALED. Červené průchody LOCKED otevřeš
+porážkou Moderatora. Drž M, prohlédni si sousední místnosti a plánuj.
+Bílý bod jsi ty, červený boss, zelený SAFE a žlutý EXIT.
+Barevné body při okrajích půdorysu označují další průchody.
+
+ARSENAL     Dvě zbraně navíc
+FIRST AID   Jídlo a lékárnička navíc
+BABLO       Tři další pokladny s penězi
+VAULT       Zaručené zabezpečení batohu a truhla navíc
+FRENZY      Víc nepřátel, vyšší odměny a protein
+RELICS      Suvenýr navíc
+
+Zasáhni dalšího soupeře do 2,35 sekundy a udržíš kombo.
+S každým zásahem získá další rána 2,5 % poškození navíc, maximálně 25 %.
+Za každý pátý zásah dostaneš 22 výdrže a bonus v Bablo. Za každé
+vyřazení soupeře se vrátí 12 výdrže. Kombo si můžeš přenést i do další místnosti.
+
+V SETTINGS lze přepnout CARTOON GORE, snížit množství efektů volbou
+EFFECTS / LOW, vypnout čísla zásahů nebo omezit otřesy kamery přes SHAKE.
+
+OVLÁDÁNÍ
+
+WASD              Pohyb včetně přechodu mezi místnostmi
+M                 Držením pozastavíš výpravu a zobrazíš mapu
+Myš               Míření
+Levé / pravé      Lehký / těžký úder, podržením útok opakuješ
+Mezerník          Úskok ve směru pohybu, v klidu směrem ke kurzoru
+E                 Sebrat, prohledat, použít SAFE nebo odejít přes EXIT
+Q                 Vybavit poslední zbraň z batohu
+Tab               Batoh při výpravě nebo skříň doma
+F                 Jídlo nebo lékárnička
+R                 Oprava aktivní zbraně pomocí sady
+J / Enter         V bytě úkoly / příprava výpravy
+Esc               Pauza nebo návrat
+F11               Celá obrazovka
+
+Batoh hru nezastaví. Počet předmětů není omezený. Stránky měníš šipkami
+nebo kolečkem myši. Rozbitá zbraň zmizí a automaticky přejdeš na pěsti.
+Při slevě se rozběhnou důchodci. Po deseti minutách útočí všichni.
+Security je miniboss. Moderator ve druhé fázi zrychlí a střídá úder
+se zásahem vyznačeného místa. Po jeho porážce se otevře další oddělení.
+
+CO ZŮSTANE
+
+EXIT zachová i vybavenou zbraň a batoh. Jídlo, cennosti a duplicitní
+suvenýry se po návratu prodají. Dočasné bonusy skončí.
+Při smrti ztratíš nezajištěný batoh, zbraň v ruce, polovinu měny
+(zaokrouhleno dolů) a jeden náhodně zvolený nasazený šperk, pokud jej máš.
+XP i zabezpečený obsah zůstanou. Dovednost Insurance sníží ztrátu měny na 25 %.
+Při opuštění hry bez extrakce se ztratí volný obsah batohu.
+Při pádu se načte poslední úspěšně uložený stav a zabezpečená zásilka.
+Hra neobnovuje polohu v obchodě.
+
+UKLÁDÁNÍ
+
+Hra ukládá při zabezpečení zásilky a při návratu domů. V bytě lze ukládat
+kliknutím na postel. Umístění profilů ve Windows
+%USERPROFILE%\AppData\LocalLow\BabloGames\BabushkaSIM
+
+Pokud Windows nedovolí zápis do této složky, hra použije složku Saves
+vedle souboru BabushkaSIM.exe a ukáže krátkou zprávu v hlavní nabídce.
+Každá složka má vlastní profily. Při přesunu hry si místní složku Saves
+zazálohuj. Hru rozbal do složky, do které smíš zapisovat.
+Pokud není dostupná ani jedna složka, uvidíš GUEST. Hra pak drží
+profily jen v paměti. Po zavření se takový postup ztratí.
+
+Na PC v bytě lze nakoupit opravy, šperky i dříve vyvezené typy zbraní.
+Gopnik je v PC / SUPPLIES za 200 Bablo před slevou. Má méně zdraví, rychleji
+běhá a úskok ho stojí méně výdrže. Babuška má o čtvrtinu účinnější léčení.
+V betě lze ve stromu utratit nejvýše 42 bodů. Volby jsou trvalé.

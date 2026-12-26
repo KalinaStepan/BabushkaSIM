@@ -1,0 +1,53 @@
+# Unity-generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Ss]aves/
+/Assets/AssetStoreTools*
+/Assets/StreamingAssets/aa/
+**/_DoNotShip/
+**/*_BackUpThisFolder_ButDontShipItWithYourGame/
+**/*_BurstDebugInformation_DoNotShip/
+
+# IDE output
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.tmp
+*.log
+
+# Local signing files and credentials
+.env
+.env.*
+*.keystore
+*.jks
+*.pfx
+*.pem
+*.p12
+*.mobileprovision
+
+# Local OS and package files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.zip
+*.unitypackage
